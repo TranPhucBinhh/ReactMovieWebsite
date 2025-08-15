@@ -1,21 +1,15 @@
 ReactMovieWebsite
 
-Ứng dụng web xem phim viết bằng React + Vite + Tailwind CSS.
-Mục tiêu: duyệt phim, tìm kiếm, xem chi tiết, danh sách yêu thích
+Giao diện web xem phim viết bằng React + Vite + Tailwind CSS.
+Mục tiêu:Gọi API hiển thị phim, duyệt phim, tìm kiếm, xem chi tiết, danh sách yêu thích
+Tích hợp gọi API dữ liệu phim có sẵn trên :https://developer.themoviedb.org/reference/intro/getting-started
 
-✨ Tính năng (gợi ý)
+✨ Tính năng làm được
 
-Duyệt danh sách phim theo thể loại / xu hướng
-
-Tìm kiếm theo tên phim
-
-Trang chi tiết: mô tả, năm phát hành, điểm đánh giá
-
-Danh sách yêu thích (Watchlist) theo tài khoản
-
-Quản trị phim (CRUD) (tùy chọn)
-
-Repo khởi tạo từ template React + Vite; cấu hình Tailwind đã có sẵn trong dự án.
+- Duyệt danh sách phim theo thể loại / xu hướng
+- Tìm kiếm theo tên phim
+- Trang chi tiết: mô tả, năm phát hành, điểm đánh giá
+- Repo khởi tạo từ template React + Vite; cấu hình Tailwind đã có sẵn trong dự án.
 
 🧱 Công nghệ
 
@@ -78,9 +72,9 @@ Bật ESLint/Prettier; thêm Husky + lint-staged (pre-commit) nếu cần.
 
 🚢 Triển khai
 
-Vercel/Netlify: import repo → chọn framework Vite → add biến môi trường (nếu có).
+Vercel/Netlify: import repo → chọn framework Vite
 
-Static hosting: npm run build → upload thư mục dist/.
+Static hosting: npm run build 
 
 📄 Tác giả
 Tác giả: Trần Phúc Bình
